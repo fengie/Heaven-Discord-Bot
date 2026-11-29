@@ -2,11 +2,17 @@
 
 This generated entry is a navigation aid. It does not assign a task, role, permission, credential, or host right.
 
+## Start ordinary repository work on GitHub
+
+For a GitHub-owned issue, verify the authenticated owner and this repository, read its current main and this file at that revision, and open the original issue. Start the [shared checkout-free task lookup](https://github.com/fengie/heaven-toolbox/issues/1365#issuecomment-7254752651) with that issue. Use its bounded GitHub reads to find related issues, implementations, tests, and reviewed findings. Verify exact source and applicability before reusing any result. Incomplete or unavailable inputs leave the affected reuse decision on hold. The [GitHub-native owner entry](https://github.com/fengie/heaven-toolbox/blob/main/tools/agent-control/NATIVE_PR_PUBLISHING.md) owns source work, review, and publication.
+
+The [child subscription](.heaven/toolbox-subscriptions.json) identifies inherited capability lineage. Resolve current Toolbox main separately for shared task lookup. Keep any private findings in the authorized session and return only source-linked, reviewed metadata through the existing owner route. Ordinary GitHub work can start here without a checkout or a managed task packet.
+
 ## Assigned task packet
 
 For managed work, get `taskId` from the controller-selected assignment and `agentId` from the authenticated current session/controller identity. Through approved controller tools, read the exact entry at `/api/tasks/{taskId}/entry` and the agent inbox at `/api/agents/{agentId}/inbox`. Do not guess identifiers from a prompt, issue title, branch, App Spec, or this file, and do not call these HTTP routes directly.
 
-If unassigned, stay in the Visitor/HOLD state and use the existing controller assignment/entry flow through approved tools. Do not infer a task or ask the user to reconstruct conversation history. If the approved controller tools are unavailable, report the exact tool blocker and remain on HOLD.
+For managed work without an assignment, stay in the Visitor/HOLD state and use the existing controller assignment/entry flow through approved tools. Do not infer a task or ask the user to reconstruct conversation history. If the approved controller tools are unavailable, report the exact tool blocker and remain on HOLD.
 
 ## Pinned Toolbox policies and tool access
 
@@ -54,6 +60,6 @@ node (Join-Path $toolbox 'tools/agent-control/research-preflight.mjs') --root $t
 if ($LASTEXITCODE -ne 0) { throw 'Shared lookup failed; do not use unverified research results.' }
 ```
 
-Connector-only callers use the same authorized exact-source evidence; do not claim this command executed when it did not. If access is unavailable, record the specific knowledge gap and continue authorized child-owned work without inventing latest research or bypassing managed admission. Compare relevant source/tests and actual applicability before reuse. Keep private lookup data and raw evidence in the authorized workspace, not public commits or logs. The reader does not grant source transfer, credentials, host access or mutation authority.
+For a projectless session, use the GitHub task lookup at the top of this file. Record which route actually returned the evidence. If access is unavailable, record the specific knowledge gap and continue authorized child-owned work while preserving managed admission. Compare relevant source/tests and actual applicability before reuse. Keep private lookup data and raw evidence in the authorized workspace. The reader does not grant source transfer, credentials, host access or mutation authority.
 
 At meaningful task/incident closeout, return compact source-linked good practices, failures, rejected alternatives, unverified findings and local-only dispositions via the existing [Child Feedback contract](https://github.com/fengie/heaven-toolbox/blob/main/tools/app-platform/CHILD_FEEDBACK.md) and original issue. Keep the actual child commit and the actual inherited subscription pin in the packet; record the live parent consulted separately. Only verified, reviewed transferable practices can become shared policy or capability implementations. Never advance the subscription merely to retrieve knowledge. Preserve child-specific data, source, acceptance and safe update/release boundaries.
